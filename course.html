@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses Offered</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f2f4f8;
+    padding:20px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    overflow:hidden;
+}
+
+.header{
+    background:linear-gradient(90deg,#7b2ff7,#0066ff);
+    color:#fff;
+    padding:20px;
+}
+
+.header h1{
+    font-size:35px;
+}
+
+.header p{
+    margin-top:8px;
+    font-size:18px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#0d1b5e;
+    color:white;
+    padding:15px;
+    font-size:18px;
+}
+
+td{
+    padding:18px;
+    text-align:center;
+    border:1px solid #ddd;
+    font-size:18px;
+}
+
+tr:nth-child(even){
+    background:#f8f9ff;
+}
+
+.badge{
+    color:white;
+    padding:8px 12px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.purple{background:#7b2ff7;}
+.blue{background:#0066ff;}
+.green{background:#28a745;}
+.orange{background:#ff8800;}
+.pink{background:#ff2d96;}
+
+.open{
+    background:#d4f8d4;
+    color:green;
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:bold;
+}
+
+.closed{
+    background:#ffd9d9;
+    color:red;
+    padding:8px 16px;
+    border-radius:20px;
+    font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+<h1>📖 Courses Offered</h1>
+<p>Explore our wide range of industry-focused courses</p>
+</div>
+
+<table>
+
+<tr>
+<th>#</th>
+<th>Course Code</th>
+<th>Course Name</th>
+<th>Department</th>
+<th>Duration</th>
+<th>Credits</th>
+<th>Fee (₹)</th>
+<th>Seats</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td><span class="badge purple">1</span></td>
+<td>CS101</td>
+<td>Data Structures</td>
+<td>Computer Science</td>
+<td>3 Months</td>
+<td><span class="badge purple">4</span></td>
+<td>₹15,000</td>
+<td>60</td>
+<td><span class="open">● Open</span></td>
+</tr>
+
+<tr>
+<td><span class="badge blue">2</span></td>
+<td>EC102</td>
+<td>Digital Electronics</td>
+<td>Electronics</td>
+<td>3 Months</td>
+<td><span class="badge blue">4</span></td>
+<td>₹14,000</td>
+<td>50</td>
+<td><span class="open">● Open</span></td>
+</tr>
+
+<tr>
+<td><span class="badge green">3</span></td>
+<td>ME103</td>
+<td>Thermodynamics</td>
+<td>Mechanical</td>
+<td>4 Months</td>
+<td><span class="badge green">5</span></td>
+<td>₹16,000</td>
+<td>40</td>
+<td><span class="closed">● Closed</span></td>
+</tr>
+
+<tr>
+<td><span class="badge orange">4</span></td>
+<td>IT104</td>
+<td>Web Development</td>
+<td>Information Technology</td>
+<td>3 Months</td>
+<td><span class="badge orange">4</span></td>
+<td>₹15,000</td>
+<td>55</td>
+<td><span class="open">● Open</span></td>
+</tr>
+
+<tr>
+<td><span class="badge pink">5</span></td>
+<td>CE105</td>
+<td>Structural Analysis</td>
+<td>Civil Engineering</td>
+<td>4 Months</td>
+<td><span class="badge pink">5</span></td>
+<td>₹16,500</td>
+<td>45</td>
+<td><span class="open">● Open</span></td>
+</tr>
+
+</table>
+
+</div>
+
+</body>
+</html>
